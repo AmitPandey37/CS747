@@ -1,0 +1,3 @@
+https://www.cse.iitb.ac.in/~shivaram/teaching/cs747-s2025/index.html
+https://en.wikipedia.org/wiki/Thompson_sampling
+https://en.wikipedia.org/wiki/Kullback%E2%80%93Leibler_divergence
